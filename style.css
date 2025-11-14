@@ -1,0 +1,25 @@
+ul li{
+    color: green;
+    font-size: 20px;
+}
+
+     p{
+            color: green;
+            font-size: 30px;
+            text-align: center;
+        }
+        button{
+            background-color: orange;
+            color: white;
+            font-size: 20px;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        h1{
+            color: blue;
+            font-size: 50px;
+            text-align: center;
+        }
+        
